@@ -1,0 +1,100 @@
+<html lang="en" class="md-theme-default">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Find Your Movie</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script charset="utf-8" src="script.js" defer></script>
+</head>
+
+<body><noscript><strong>We're sorry but blinker-webapp doesn't work properly without JavaScript enabled. Please enable
+            it to continue.</strong></noscript>
+    <div data-v-5fdf2371="" id="app">
+        <div data-v-040c1d60="" data-v-5fdf2371="" class="flex flex-col" style="display: flex; flex: 1 1 0%;">
+            <div data-v-390ceb07="" data-v-040c1d60="" class="navbar flex flex-col">
+                <div data-v-390ceb07="" class="flex content-wrapper justify-between align-center"
+                    style="flex-direction: row; z-index: 1005;">
+                    <div data-v-390ceb07="" class="logo"><img data-v-390ceb07="" src="/assets\OMDbAPI.png"
+                            alt="blinker logo" class="logo"></div>
+                    <div data-v-390ceb07="" class="links flex align-center justify-between"><a data-v-390ceb07=""
+                            href="/" class="link router-link-active">Home</a><a data-v-390ceb07="" href="/"
+                            class="link router-link-exact-active router-link-active">Find your movie</a><a
+                            data-v-390ceb07="" class="btn-contact">Contact</a></div>
+                    <div data-v-48b363cf="" data-v-390ceb07="" id="phone-nav">
+                        <div data-v-48b363cf="" class="bento-menu">
+                            <div data-v-48b363cf="" style="background-color: rgb(255, 255, 255);"></div>
+                            <div data-v-48b363cf="" style="background-color: rgb(255, 255, 255);"></div>
+                            <div data-v-48b363cf="" style="background-color: rgb(255, 255, 255);"></div>
+                            <div data-v-48b363cf="" style="background-color: rgb(255, 255, 255);"></div>
+                            <div data-v-48b363cf="" style="background-color: rgb(255, 255, 255);"></div>
+                            <div data-v-48b363cf="" style="background-color: rgb(255, 255, 255);"></div>
+                            <div data-v-48b363cf="" style="background-color: rgb(255, 255, 255);"></div>
+                            <div data-v-48b363cf="" style="background-color: rgb(255, 255, 255);"></div>
+                            <div data-v-48b363cf="" style="background-color: rgb(255, 255, 255);"></div>
+                        </div>
+                        <div data-v-48b363cf="" class="close-btn"></div>
+                        <div data-v-48b363cf="" class="showMenu"><a data-v-48b363cf="" href="/"
+                                class="link router-link-active">Home</a><a data-v-48b363cf="" href="/"
+                                class="link router-link-exact-active router-link-active">Find your movie</a><a
+                                data-v-48b363cf="" href="/" class="link router-link-active">Contact</a></div>
+                    </div>
+                </div>
+                <div data-v-390ceb07="" class="content-wrapper flex-col align-center" style="margin-top: 40px;">
+                    <h1 data-v-390ceb07="">Browse Movies</h1>
+                    <div data-v-390ceb07="" class="input-wrap"><input data-v-390ceb07="" type="text"
+                            placeholder="Search by movie title or keyword">
+                        <div data-v-390ceb07="" class="search-wrapper flex justify-center align-center"><svg
+                                data-v-390ceb07="" aria-hidden="true" focusable="false" data-prefix="fas"
+                                data-icon="search" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                class="svg-inline--fa fa-search fa-w-16">
+                                <path data-v-390ceb07="" fill="currentColor"
+                                    d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"
+                                    class=""></path>
+                            </svg></div>
+                    </div>
+                </div>
+                <div data-v-390ceb07="" class="overlay"></div>
+            </div>
+            <section data-v-040c1d60="" id="search">
+                <div data-v-040c1d60="" class="md-progress-bar md-indeterminate md-theme-default"
+                    style="position: absolute; top: 0px; left: 0px; right: 0px;">
+                    <div class="md-progress-bar-track"></div>
+                    <div class="md-progress-bar-fill"></div>
+                    <div class="md-progress-bar-buffer"></div>
+                </div>
+                <div id="filter" class="content-wrapper justify-between align-center">
+                    <h1 class="search-info">
+                        <span class="black-txt">Search results:</span>
+                        <span id="results-count">0 of 0 movies</span>
+                    </h1>
+
+                    <div class="sort-filter">
+                        <label for="sort-select"><span class="black-txt">Sort by:</span></label>
+                        <select id="sort-select">
+                            <option value="az">Alphabetical A to Z</option>
+                            <option value="za">Alphabetical Z to A</option>
+                            <option value="newest">Newest to Oldest</option>
+                            <option value="oldest">Oldest to Newest</option>
+                        </select>
+                    </div>
+                </div>
+                <div data-v-ca62299c="" data-v-040c1d60="" id="cars">
+                    <div data-v-ca62299c="" class="content-wrapper">
+                        <div id="message-area" class="message-area"></div>
+                        <div id="results" class="movie-grid"></div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+    <div class="content-wrapper">
+        <p>&copy; 2026 Movie Finder. Built by Sam Dolle.</p>
+    </div>
+    </footer>
+</body>
+
+</html>
